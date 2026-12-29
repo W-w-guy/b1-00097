@@ -5,7 +5,7 @@
 【验收证据（四元组）】
 
 AC1 原文：一道完整的「企业官网·Visual Coding 网站开发·专家」题：原始需求、输入素材、参考成品、rubric 四部分齐全，放一个目录/仓库。
-判定方式：一道完整的「企业官网·Visual Coding 网站开发·专家」题：原始需求、输入素材、参考成品、rubric 四部分齐全，放一个目录/仓库。 —— 对交付目录做清单断言：brief.md ≥800 字（R1→R3 三轮、14 条功能点 F01~F14）；data.json 24 条 = 4 事业部 + 12 新闻 + 8 岗位；rubric.md 24 条 Q-01..Q-24；reference/ 三文件非空；wireframes/ 三张 PNG ≥5KB；文本交付文件纯 LF（V35）。路径一：verify 直接读磁盘（V01~V05、V35）；路径二：换数据源——另走 pytest tests/test_b1.py 从磁盘独立再数一遍四部分与 24 条（test_brief_three_rounds_and_14_points / test_data_parts_4_12_8），与 verify 是两条各自独立的路径。压边界：brief.md 下界 800 字（799 判红）、rubric 恰 24 行、data 恰 24 条、单张 PNG 下界 5120 字节、含 CR 字节的文件数恰为 0。反向对照：删掉 rubric.md 必须 V03 变红、data.json 删一条新闻必须 V02 变红；反证：注入 I01/I02 必须让 verify 变红。逐对象：brief/data/rubric/reference/wireframes 五类逐个打印字数、条数、字节数。
+判定方式：一道完整的「企业官网·Visual Coding 网站开发·专家」题：原始需求、输入素材、参考成品、rubric 四部分齐全，放一个目录/仓库。 —— 对交付目录做清单断言：brief.md ≥800 字（R1→R3 三轮、14 条功能点 F01~F14）；data.json 24 条 = 4 事业部 + 12 新闻 + 8 岗位；rubric.md 24 条 Q-01..Q-24；reference/ 三文件非空；wireframes/ 三张 PNG ≥5KB；文本交付文件纯 LF（V35）。路径一：verify 直接读磁盘（V01~V05、V35）；路径二：换数据源——另走 pytest tests/test_b1.py 从磁盘独立核对四部分与 24 条（test_brief_three_rounds_and_14_points / test_data_parts_4_12_8），与 verify 是两条各自独立的路径。压边界：brief.md 下界 800 字（799 判红）、rubric 恰 24 行、data 恰 24 条、单张 PNG 下界 5120 字节、含 CR 字节的文件数恰为 0。反向对照：删掉 rubric.md 必须 V03 变红、data.json 删一条新闻必须 V02 变红；反证：注入 I01/I02 必须让 verify 变红。逐对象：brief/data/rubric/reference/wireframes 五类逐个打印字数、条数、字节数。
 复核命令：python tools/verify.py    # 35 条断言，逐条 [ACn] 锚点
 实际输出原文：
 [PASS] [AC1] V01 brief.md 存在且 ≥800 字 | brief.md=1569 字
@@ -20,10 +20,10 @@ AC2 原文：参考成品能在干净环境启动运行，与原始需求逐条�
 复核命令：python tools/verify.py    # 35 条断言，逐条 [ACn] 锚点
 实际输出原文：
 [PASS] [AC2] V06 全新目录 http=200 并渲染首页 | http=200 fresh_dir=yes
-[PASS] [AC2] V07 外网请求数 = 0 | requests=4 hosts=['127.0.0.1:56555'] external=0
+[PASS] [AC2] V07 外网请求数 = 0 | requests=4 hosts=['127.0.0.1:64248'] external=0
 [PASS] [AC2] V08 console 报错数 = 0 | console_errors=0
 [PASS] [AC2] V09 375px 无横向滚动 | scrollWidth=375 <= 375
-[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=292
+[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=358
 [PASS] [AC2] V24 F14 焦点顺序 Tab 前 5 站 | tab=['skip', 'navHome', 'navDiv', 'navNews', 'navJobs']
 [PASS] [AC2] V11 F01 首页 4 张事业部卡片 | cards=['D1', 'D2', 'D3', 'D4']
 [PASS] [AC2] V12 F02 事业部切换 标题随标签变且 URL 含 div | 标题序列=['度假酒店事业部', '服务式公寓事业部', '酒店餐饮事业部'] url含div=[True, True, True]

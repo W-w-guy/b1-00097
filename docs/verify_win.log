@@ -5,10 +5,10 @@
 [PASS] [AC1] V05 3 张线框 PNG 存在且 ≥5KB | wf_home.png=24074B wf_news.png=21620B wf_jobs.png=55615B
 PARTS 4/4 brief.md=1569字节 data.json=24条 index.html=3028B rubric.md=24条
 [PASS] [AC2] V06 全新目录 http=200 并渲染首页 | http=200 fresh_dir=yes
-[PASS] [AC2] V07 外网请求数 = 0 | requests=4 hosts=['127.0.0.1:50821'] external=0
+[PASS] [AC2] V07 外网请求数 = 0 | requests=4 hosts=['127.0.0.1:63007'] external=0
 [PASS] [AC2] V08 console 报错数 = 0 | console_errors=0
 [PASS] [AC2] V09 375px 无横向滚动 | scrollWidth=375 <= 375
-[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=399
+[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=376
 [PASS] [AC2] V24 F14 焦点顺序 Tab 前 5 站 | tab=['skip', 'navHome', 'navDiv', 'navNews', 'navJobs']
 [PASS] [AC2] V11 F01 首页 4 张事业部卡片 | cards=['D1', 'D2', 'D3', 'D4']
 [PASS] [AC2] V12 F02 事业部切换 标题随标签变且 URL 含 div | 标题序列=['度假酒店事业部', '服务式公寓事业部', '酒店餐饮事业部'] url含div=[True, True, True]

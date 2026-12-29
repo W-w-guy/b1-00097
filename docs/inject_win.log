@@ -1,0 +1,7 @@
+[CAUGHT ] I01 删掉 rubric.md | V03 必红 | 3 条 FAIL: [FAIL] [AC1] V03 rubric.md 24 条（Q-01..Q-24） | rows=0 first=- last=-
+[CAUGHT ] I02 data.json 删一条新闻 | V02 必红 | 2 条 FAIL: [FAIL] [AC1] V02 data.json 24 条（4 事业部 + 12 新闻 + 8 岗位） | divisions=4 news=11 jobs=8 合计=23
+[CAUGHT ] I03 SOURCES.md 改一位 sha | V31 必红 | 1 条 FAIL: [FAIL] [AC4] V31 sha256 与盘上文件逐位一致 | 不一致=['data.json']
+[CAUGHT ] I04 删掉 wireframes/wf_news.png | V05 必红 | 1 条 FAIL: [FAIL] [AC1] V05 3 张线框 PNG 存在且 ≥5KB | wf_home.png=24074B wf_news.png=-1B wf_jobs.png=55615B
+[CAUGHT ] I05 把 README.md 写成 CRLF 字节（BIN_INJECT） | V35(纯 LF) 必红 | 1 条 FAIL: [FAIL] [AC1] V35 文本交付文件纯 LF（无 CR 字节） | 含 CR 文件=['README.md'] 共 1 个
+INJECT 抓到 5/5（每条 [CAUGHT] = 交付物改坏后 verify 正确地变红）
+INJECT SUMMARY  抓到 5/5，未抓 0，失效 0

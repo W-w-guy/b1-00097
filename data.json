@@ -1,0 +1,208 @@
+{
+ "divisions": [
+  {
+   "id": "D1",
+   "name": "商务酒店事业部",
+   "short": "商务酒店",
+   "head": "邓辉",
+   "people": 1400,
+   "revenue_m": 660,
+   "city": "广州",
+   "intro": "中端商务酒店直营与加盟"
+  },
+  {
+   "id": "D2",
+   "name": "度假酒店事业部",
+   "short": "度假酒店",
+   "head": "罗敏",
+   "people": 760,
+   "revenue_m": 520,
+   "city": "三亚",
+   "intro": "海滨与山地度假酒店运营"
+  },
+  {
+   "id": "D3",
+   "name": "服务式公寓事业部",
+   "short": "服务式公寓",
+   "head": "高翔",
+   "people": 340,
+   "revenue_m": 210,
+   "city": "苏州",
+   "intro": "长租服务式公寓与商旅住宿"
+  },
+  {
+   "id": "D4",
+   "name": "酒店餐饮事业部",
+   "short": "酒店餐饮",
+   "head": "唐蕾",
+   "people": 520,
+   "revenue_m": 240,
+   "city": "厦门",
+   "intro": "酒店餐饮与宴会管理"
+  }
+ ],
+ "news": [
+  {
+   "id": "N-2026-01",
+   "year": 2026,
+   "division": "D1",
+   "title": "广州珠江新城店开业",
+   "date": "2026-02-15",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2026-02",
+   "year": 2026,
+   "division": "D2",
+   "title": "三亚海棠湾度假酒店二期迎客",
+   "date": "2026-02-27",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2026-03",
+   "year": 2026,
+   "division": "D3",
+   "title": "苏州工业园公寓项目签约",
+   "date": "2026-03-08",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2026-04",
+   "year": 2026,
+   "division": "D4",
+   "title": "厦门宴会中心完成改造",
+   "date": "2026-03-19",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2026-05",
+   "year": 2026,
+   "division": "D1",
+   "title": "会员体系改版方案评审",
+   "date": "2026-03-28",
+   "status": "草稿"
+  },
+  {
+   "id": "N-2025-01",
+   "year": 2025,
+   "division": "D2",
+   "title": "度假酒店获年度口碑奖",
+   "date": "2025-11-14",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2025-02",
+   "year": 2025,
+   "division": "D3",
+   "title": "长租公寓入住率创新高",
+   "date": "2025-10-22",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2025-03",
+   "year": 2025,
+   "division": "D4",
+   "title": "酒店餐饮供应链集中采购上线",
+   "date": "2025-09-16",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2025-04",
+   "year": 2025,
+   "division": "D1",
+   "title": "商务酒店品牌形象升级",
+   "date": "2025-07-25",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2025-05",
+   "year": 2025,
+   "division": "D2",
+   "title": "山地度假项目奠基",
+   "date": "2025-06-04",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2024-01",
+   "year": 2024,
+   "division": "D4",
+   "title": "中餐厨房标准体系发布",
+   "date": "2024-12-10",
+   "status": "已发布"
+  },
+  {
+   "id": "N-2024-02",
+   "year": 2024,
+   "division": "D3",
+   "title": "公寓智能门锁全面换装",
+   "date": "2024-08-20",
+   "status": "已发布"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "J-01",
+   "title": "前厅经理",
+   "division": "D1",
+   "city": "广州",
+   "headcount": 2,
+   "status": "open"
+  },
+  {
+   "id": "J-02",
+   "title": "客房主管",
+   "division": "D1",
+   "city": "广州",
+   "headcount": 3,
+   "status": "open"
+  },
+  {
+   "id": "J-03",
+   "title": "度假酒店总经理",
+   "division": "D2",
+   "city": "三亚",
+   "headcount": 1,
+   "status": "open"
+  },
+  {
+   "id": "J-04",
+   "title": "康乐部主管",
+   "division": "D2",
+   "city": "三亚",
+   "headcount": 2,
+   "status": "open"
+  },
+  {
+   "id": "J-05",
+   "title": "公寓管家",
+   "division": "D3",
+   "city": "苏州",
+   "headcount": 4,
+   "status": "open"
+  },
+  {
+   "id": "J-06",
+   "title": "租赁专员",
+   "division": "D3",
+   "city": "苏州",
+   "headcount": 2,
+   "status": "open"
+  },
+  {
+   "id": "J-07",
+   "title": "餐饮部经理",
+   "division": "D4",
+   "city": "厦门",
+   "headcount": 2,
+   "status": "open"
+  },
+  {
+   "id": "J-08",
+   "title": "预订员",
+   "division": "D4",
+   "city": "厦门",
+   "headcount": 1,
+   "status": "closed"
+  }
+ ]
+}
